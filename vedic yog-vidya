@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name | Yoga Instructor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #f7f6f3;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #e6efe9;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 20px;
+    }
+    .classes, .schedule {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #e6efe9;
+    }
+    a {
+      color: #5a7f71;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Your Name</h1>
+  <p>Yoga Instructor • Mindful Movement • Breath & Balance</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I’m a certified yoga instructor dedicated to helping students build strength,
+    flexibility, and inner calm through mindful movement and breathwork.
+    My classes are welcoming, grounding, and adaptable for all levels.
+  </p>
+</section>
+
+<section>
+  <h2>Classes</h2>
+  <div class="classes">
+    <div class="card">
+      <h3>Vinyasa Flow</h3>
+      <p>Dynamic, breath-linked movement to build strength and flexibility.</p>
+    </div>
+    <div class="card">
+      <h3>Gentle Yoga</h3>
+      <p>Slow, nourishing practices for relaxation and restoration.</p>
+    </div>
+    <div class="card">
+      <h3>Private Sessions</h3>
+      <p>One-on-one personalized yoga tailored to your needs.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Schedule</h2>
+  <div class="schedule">
+    <div class="card">
+      <strong>Monday</strong><br>
+      6:00 PM – Vinyasa Flow
+    </div>
+    <div class="card">
+      <strong>Wednesday</strong><br>
+      7:00 PM – Gentle Yoga
+    </div>
+    <div class="card">
+      <strong>Saturday</strong><br>
+      9:00 AM – All Levels
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>
+    Email: <a href="mailto:your@email.com">your@email.com</a><br>
+    Instagram: <a href="#">@yourhandle</a>
+  </p>
+</section>
+
+<footer>
+  © 2026 Your Name • Yoga Instructor
+</footer>
+
+</body>
+</html>
